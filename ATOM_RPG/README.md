@@ -1,5 +1,7 @@
 # ATOM RPG — техника для Tabletop Simulator
 
+**Здания:** см. [BUILDINGS.md](BUILDINGS.md).
+
 Модели из ATOM RPG, запечённые в один меш + одну текстуру. В TTS: Objects → Components → Custom → Model:
 
 - **Model/Mesh** — ссылка на `.obj`
