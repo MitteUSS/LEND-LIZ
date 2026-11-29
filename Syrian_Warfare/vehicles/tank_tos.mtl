@@ -1,0 +1,3 @@
+newmtl tank_tos
+Kd 1 1 1
+map_Kd tank_tos.jpg

@@ -1,0 +1,3 @@
+newmtl tank_bmp2_base
+Kd 1 1 1
+map_Kd tank_bmp2_base.jpg

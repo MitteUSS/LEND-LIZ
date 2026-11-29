@@ -1,0 +1,3 @@
+newmtl new_pickup_police
+Kd 1 1 1
+map_Kd new_pickup_police.jpg

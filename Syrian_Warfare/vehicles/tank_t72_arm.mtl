@@ -1,0 +1,3 @@
+newmtl tank_t72_arm
+Kd 1 1 1
+map_Kd tank_t72_arm.jpg

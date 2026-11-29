@@ -1,0 +1,3 @@
+newmtl new_Truck_body
+Kd 1 1 1
+map_Kd new_Truck_body.jpg

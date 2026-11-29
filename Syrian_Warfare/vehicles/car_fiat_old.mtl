@@ -1,0 +1,3 @@
+newmtl car_fiat_old
+Kd 1 1 1
+map_Kd car_fiat_old.jpg

@@ -1,0 +1,3 @@
+newmtl bus_green_01
+Kd 1 1 1
+map_Kd bus_green_01.jpg
