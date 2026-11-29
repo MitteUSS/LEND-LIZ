@@ -1,0 +1,3 @@
+newmtl car_crane_burn
+Kd 1 1 1
+map_Kd car_crane_burn.jpg

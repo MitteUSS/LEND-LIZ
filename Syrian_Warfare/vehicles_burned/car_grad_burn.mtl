@@ -1,0 +1,3 @@
+newmtl car_grad_burn
+Kd 1 1 1
+map_Kd car_grad_burn.jpg

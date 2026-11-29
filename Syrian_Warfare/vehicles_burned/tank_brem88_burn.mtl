@@ -1,0 +1,3 @@
+newmtl tank_brem88_burn
+Kd 1 1 1
+map_Kd tank_brem88_burn.jpg

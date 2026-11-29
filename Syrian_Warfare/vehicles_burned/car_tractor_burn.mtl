@@ -1,0 +1,3 @@
+newmtl car_tractor_burn
+Kd 1 1 1
+map_Kd car_tractor_burn.jpg

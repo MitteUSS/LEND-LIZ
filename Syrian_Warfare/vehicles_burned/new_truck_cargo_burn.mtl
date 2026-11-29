@@ -1,0 +1,3 @@
+newmtl new_truck_cargo_burn
+Kd 1 1 1
+map_Kd new_truck_cargo_burn.jpg

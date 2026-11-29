@@ -1,0 +1,3 @@
+newmtl car_toyota_track_burn
+Kd 1 1 1
+map_Kd car_toyota_track_burn.jpg

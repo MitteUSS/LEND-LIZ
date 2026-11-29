@@ -1,0 +1,3 @@
+newmtl new_car_burned_01
+Kd 1 1 1
+map_Kd new_car_burned_01.jpg

@@ -1,0 +1,3 @@
+newmtl car_minivan_burn
+Kd 1 1 1
+map_Kd car_minivan_burn.jpg
