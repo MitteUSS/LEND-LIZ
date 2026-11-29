@@ -1,0 +1,69 @@
+{
+ "SaveName": "",
+ "GameMode": "",
+ "Date": "",
+ "Gravity": 0.5,
+ "PlayArea": 0.5,
+ "GameType": "",
+ "GameComplexity": "",
+ "Tags": [],
+ "Table": "",
+ "Sky": "",
+ "Note": "",
+ "Rules": "",
+ "TabStates": {},
+ "ObjectStates": [
+  {
+   "GUID": "442e3d",
+   "Name": "Custom_Model",
+   "Transform": {
+    "posX": 0,
+    "posY": 1.0,
+    "posZ": 0,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 0.25,
+    "scaleY": 0.25,
+    "scaleZ": 0.25
+   },
+   "Nickname": "city_stuf_velosiped",
+   "Description": "ATOM RPG, коллайдер: convex",
+   "GMNotes": "",
+   "ColorDiffuse": {
+    "r": 1,
+    "g": 1,
+    "b": 1
+   },
+   "Locked": false,
+   "Grid": false,
+   "Snap": false,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": true,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "Hands": false,
+   "CustomMesh": {
+    "MeshURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ/main/ATOM_RPG/extra/city_stuf_velosiped.obj",
+    "DiffuseURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ/main/ATOM_RPG/extra/city_stuf_velosiped.jpg",
+    "NormalURL": "",
+    "ColliderURL": "https://raw.githubusercontent.com/MitteUSS/LEND-LIZ/main/ATOM_RPG/extra/city_stuf_velosiped_collider.obj",
+    "Convex": true,
+    "MaterialIndex": 0,
+    "TypeIndex": 0,
+    "CastShadows": true
+   },
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": ""
+  }
+ ],
+ "XmlUI": "",
+ "LuaScript": "",
+ "LuaScriptState": "",
+ "VersionNumber": ""
+}
